@@ -263,7 +263,7 @@ function residentArt(p){
   '202':'<path d="M21 31Q20 16 35 13Q51 9 60 25L54 27Q41 22 26 31Z" fill="H"/><path d="M26 51Q40 68 54 49Q51 65 41 67Q28 65 26 51Z" fill="H"/>',
   '101':'<path d="M22 33Q17 24 25 16Q31 4 47 12Q60 13 60 34L53 29Q39 20 27 30Z" fill="H"/><circle cx="50" cy="12" r="11" fill="H"/><path d="M19 41Q17 54 24 60M58 40Q62 53 57 61" fill="none" stroke="H" stroke-width="7"/>',
   '102':'<path d="M18 29Q21 16 37 12Q51 7 61 25L55 29Q36 23 24 33Z" fill="H"/><path d="M24 17h40l-4 10H18Z" fill="H"/><path d="M26 49Q38 61 53 48Q54 60 40 65Q27 62 26 49Z" fill="H"/>'
- }[p.id].replaceAll('H',c.hair);
+ }[p.id].replaceAll('"H"',`"${c.hair}"`);
  const accessory={
   '301':'<path d="M30 78L40 68L51 79" stroke="#827d77" stroke-width="1.4" fill="none"/>',
   '302':'<rect x="17" y="37" width="7" height="20" rx="3" fill="#26333b"/><rect x="56" y="37" width="7" height="20" rx="3" fill="#26333b"/><path d="M21 38Q18 10 40 12Q61 11 60 38" fill="none" stroke="#66737b" stroke-width="3" opacity=".7"/>',
